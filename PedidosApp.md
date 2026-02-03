@@ -1,4 +1,4 @@
-Manual de usuario para PedidosApp
+# Manual de usuario para PedidosApp
 
 Versión: 1.0
 Fecha: 02/12/2025
