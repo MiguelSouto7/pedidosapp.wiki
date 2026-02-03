@@ -6,7 +6,7 @@ Desarrollado por: Miguel Souto
 Contacto: lmiguelSoutol@gmail.com
 
 Índice
-**1.** Introducción
+**1.** [Introducción](https://github.com/MiguelSouto7/pedidosapp/wiki/PedidosApp)
 
 **2.** Funciones principales de la aplicación
 
