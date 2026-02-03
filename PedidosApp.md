@@ -8,7 +8,7 @@ Miguel Souto
 
 Contacto: lmiguelSoutol@gmail.com
 
-Índice
+_**Índice**_
 
 **1.**     [Introducción](https://github.com/MiguelSouto7/pedidosapp/wiki/Introducci%C3%B3n)
 
