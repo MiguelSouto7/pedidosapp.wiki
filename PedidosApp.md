@@ -24,13 +24,4 @@ Contacto: lmiguelSoutol@gmail.com
 
 **3.** [Preguntas frecuentes](https://github.com/MiguelSouto7/pedidosapp/wiki/Preguntas-frecuentes)
 
-**4.** Contacto y soporte
-
-
-## **4.** Contacto y soporte
-Para dudas, sugerencias o incidencias relacionadas con la aplicación:
-
-Desarrollador: Miguel Souto
-
-Email: lmiguelSoutol@gmail.com
-
+**4.** [Contacto y soporte](https://github.com/MiguelSouto7/pedidosapp/wiki/Contacto-y-soporte)
