@@ -16,7 +16,7 @@ Contacto: lmiguelSoutol@gmail.com
 
 **2.1** [Crear un nuevo pedido](https://github.com/MiguelSouto7/pedidosapp/wiki/Crear-un-nuevo-pedido)
 
-**2.2** Seleccionar productos
+**2.2** [Seleccionar productos](https://github.com/MiguelSouto7/pedidosapp/wiki/Seleccionar-productos)
 
 **2.3** Ver el resumen del pedido
 
@@ -27,24 +27,6 @@ Contacto: lmiguelSoutol@gmail.com
 **4.** Contacto y soporte
 
 
-## **2.2** Seleccionar productos
-Al pulsar “Añadir productos”, se abre la pantalla de la carta del bar.
-
-En esta pantalla el usuario puede:
-
-Ver la lista de productos disponibles.
-
-Añadir unidades con el botón (+).
-
-Quitar unidades con el botón (–).
-
-Ver cuántas unidades lleva seleccionadas de cada producto.
-
-Consultar el total provisional y el número total de productos.
-
-Confirmar la selección o cancelar.
-
-Los cambios se reflejan automáticamente en el total provisional.
 
 ## **2.3** Ver el resumen del pedido
 Una vez seleccionados los productos y la mesa, el usuario puede pulsar “Ver resumen”.
