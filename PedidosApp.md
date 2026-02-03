@@ -20,25 +20,12 @@ Contacto: lmiguelSoutol@gmail.com
 
 **2.3** [Ver el resumen del pedido](https://github.com/MiguelSouto7/pedidosapp/wiki/Ver-el-resumen-del-pedido)
 
-**2.4** Guardar o cancelar un pedido
+**2.4** [Guardar o cancelar un pedido](https://github.com/MiguelSouto7/pedidosapp/wiki/Guardar-o-cancelar-un-pedido)
 
 **3.** Preguntas frecuentes
 
 **4.** Contacto y soporte
 
-
-## **2.4** Guardar o cancelar un pedido
-En la pantalla principal, el usuario puede:
-
-Guardar pedido
-Se valida que haya mesa y productos seleccionados.
-
-Se muestra un mensaje de confirmación.
-
-El pedido se devuelve a la pantalla anterior.
-
-Cancelar
-Se vuelve atrás sin guardar nada.
 
 ## **3.** Preguntas frecuentes
 ¿Se puede crear un pedido sin seleccionar productos?
