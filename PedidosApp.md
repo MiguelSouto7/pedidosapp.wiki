@@ -10,9 +10,9 @@ Contacto: lmiguelSoutol@gmail.com
 
 _**Índice**_
 
-  **1.**     [Introducción](https://github.com/MiguelSouto7/pedidosapp/wiki/Introducci%C3%B3n)
+  **1.**    *  [Introducción](https://github.com/MiguelSouto7/pedidosapp/wiki/Introducci%C3%B3n)
 
-  **2.**     [Funciones principales de la aplicación](https://github.com/MiguelSouto7/pedidosapp/wiki/Funciones-principales-de-la-aplicaci%C3%B3n)
+  **2.**     * [Funciones principales de la aplicación](https://github.com/MiguelSouto7/pedidosapp/wiki/Funciones-principales-de-la-aplicaci%C3%B3n)
 
   **2.1**    [Crear un nuevo pedido](https://github.com/MiguelSouto7/pedidosapp/wiki/Crear-un-nuevo-pedido)
 
