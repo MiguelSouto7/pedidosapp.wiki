@@ -14,7 +14,7 @@ Contacto: lmiguelSoutol@gmail.com
 
 **2.** [Funciones principales de la aplicación](https://github.com/MiguelSouto7/pedidosapp/wiki/Funciones-principales-de-la-aplicaci%C3%B3n)
 
-**2.1** Crear un nuevo pedido
+**2.1** [Crear un nuevo pedido](https://github.com/MiguelSouto7/pedidosapp/wiki/Crear-un-nuevo-pedido)
 
 **2.2** Seleccionar productos
 
@@ -26,21 +26,6 @@ Contacto: lmiguelSoutol@gmail.com
 
 **4.** Contacto y soporte
 
-
-
-## **2.** Funciones principales de la aplicación
-A continuación se explican las acciones más importantes que puede realizar el usuario dentro de la aplicación.
-
-## **2.1** Crear un nuevo pedido
-Al iniciar la aplicación, se muestra la pantalla principal donde el usuario puede:
-
-Introducir la mesa o nombre del cliente.
-
-Acceder a la carta para seleccionar productos.
-
-Consultar el total provisional del pedido.
-
-El campo “Mesa / Nombre” es obligatorio para continuar.
 
 ## **2.2** Seleccionar productos
 Al pulsar “Añadir productos”, se abre la pantalla de la carta del bar.
