@@ -1,5 +1,6 @@
 ## **3.** Preguntas frecuentes
 ¿Se puede crear un pedido sin seleccionar productos?
+
 No. La aplicación indica que faltan datos por añadir.
 
 ¿Qué pasa si no escribo la mesa o nombre?
