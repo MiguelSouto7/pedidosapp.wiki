@@ -8,7 +8,7 @@ Contacto: lmiguelSoutol@gmail.com
 Índice
 **1.** [Introducción](https://github.com/MiguelSouto7/pedidosapp/wiki/Introducci%C3%B3n)
 
-**2.** Funciones principales de la aplicación
+**2.** [Funciones principales de la aplicación](url)
 
 **2.1** Crear un nuevo pedido
 
@@ -22,11 +22,7 @@ Contacto: lmiguelSoutol@gmail.com
 
 **4.** Contacto y soporte
 
-## **1.** Introducción
-La aplicación PedidosApp permite gestionar pedidos de un bar de forma sencilla y rápida.
-El usuario puede seleccionar productos desde una carta, indicar la mesa o nombre del cliente, calcular el total y visualizar un resumen antes de guardar el pedido.
 
-La interfaz está diseñada para ser intuitiva y accesible, facilitando el trabajo del personal del bar.
 
 ## **2.** Funciones principales de la aplicación
 A continuación se explican las acciones más importantes que puede realizar el usuario dentro de la aplicación.
