@@ -18,7 +18,7 @@ Contacto: lmiguelSoutol@gmail.com
 
 **2.2** [Seleccionar productos](https://github.com/MiguelSouto7/pedidosapp/wiki/Seleccionar-productos)
 
-**2.3** [Ver el resumen del pedido](url)
+**2.3** [Ver el resumen del pedido](https://github.com/MiguelSouto7/pedidosapp/wiki/Ver-el-resumen-del-pedido)
 
 **2.4** Guardar o cancelar un pedido
 
@@ -26,24 +26,6 @@ Contacto: lmiguelSoutol@gmail.com
 
 **4.** Contacto y soporte
 
-
-
-## **2.3** Ver el resumen del pedido
-Una vez seleccionados los productos y la mesa, el usuario puede pulsar “Ver resumen”.
-
-En esta pantalla se muestra:
-
-Mesa o nombre del cliente.
-
-Lista completa de productos seleccionados.
-
-Cantidad de cada producto.
-
-Precio unitario.
-
-Total final del pedido.
-
-Esta pantalla es de solo lectura.
 
 ## **2.4** Guardar o cancelar un pedido
 En la pantalla principal, el usuario puede:
