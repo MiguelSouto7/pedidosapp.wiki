@@ -92,16 +92,16 @@ Cancelar
 Se vuelve atrás sin guardar nada.
 
 3. Preguntas frecuentes
-¿Puedo crear un pedido sin seleccionar productos?
+¿Se puede crear un pedido sin seleccionar productos?
 No. La aplicación indica que faltan datos por añadir.
 
 ¿Qué pasa si no escribo la mesa o nombre?
 La aplicación muestra un mensaje indicando que faltan datos por agregar.
 
-¿Puedo modificar un pedido ya guardado?
+¿Se puede modificar un pedido ya guardado?
 No. En esta versión solo se permite crear pedidos nuevos.
 
-¿Puedo eliminar productos desde el resumen?
+¿Se puede eliminar productos desde el resumen?
 No. Para modificar cantidades debes volver a la pantalla de selección.
 
 ¿La aplicación guarda los pedidos de forma permanente?
@@ -110,6 +110,7 @@ No. Los pedidos se almacenan en memoria mientras la aplicación está abierta.
 4. Contacto y soporte
 Para dudas, sugerencias o incidencias relacionadas con la aplicación:
 
-Desarrollador: Miguel Souto
+Desarrollador: 
+Miguel Souto
 Email: lmiguelSoutol@gmail.com
 
