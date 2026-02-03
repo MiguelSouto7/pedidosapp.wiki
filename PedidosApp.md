@@ -18,7 +18,7 @@ Contacto: lmiguelSoutol@gmail.com
 
 **2.2** [Seleccionar productos](https://github.com/MiguelSouto7/pedidosapp/wiki/Seleccionar-productos)
 
-**2.3** Ver el resumen del pedido
+**2.3** [Ver el resumen del pedido](url)
 
 **2.4** Guardar o cancelar un pedido
 
