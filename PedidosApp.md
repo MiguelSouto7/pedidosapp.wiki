@@ -111,5 +111,6 @@ No. Los pedidos se almacenan en memoria mientras la aplicación está abierta.
 Para dudas, sugerencias o incidencias relacionadas con la aplicación:
 
 Desarrollador: Miguel Souto
+
 Email: lmiguelSoutol@gmail.com
 
