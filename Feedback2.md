@@ -2,12 +2,12 @@ feedback-Garcia Espana Alejandro
 Punto 1
 Estructura y funcionalidad de la aplicación
 
-La aplicación presenta una estructura Flutter válida y funcional. El proyecto se organiza con las carpetas estándar (lib, android, ios, web), lo cual facilita la comprensión inicial. La aplicación del bar funciona y permite navegar entre pantallas, lo que demuestra que la base del ejercicio está correctamente implementada.
+La aplicación que esta creada con flutter funciona correctamente. Se puede observar un código limpio y bien estructurado, además, sigue el mvvm.
 
 Punto 2
 Comentarios y documentación
 
-En este punto se puede apreciar que se han comentado correctamente los metodos. También se creo la carpeta docs/api y se genero la documentación automática con dart doc.
+En el código se han comentado los métodos de forma correcta. También se generó la ca
 
 Punto 3
 Tooltips, validaciones y snackbars
