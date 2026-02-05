@@ -1,4 +1,4 @@
-# feedback_rilo_juan_cana.md
+# feedback-Rilo Juan Cana
 ### Punto 1
 > Estructura y funcionalidad de la aplicación
 
