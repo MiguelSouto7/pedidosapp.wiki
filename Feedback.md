@@ -12,7 +12,7 @@ En este punto se puede apreciar que se han comentado correctamente los metodos. 
 ### Punto 3
 > Tooltips, validaciones y snackbars
 
-Se agregaron correctamente los tooltips y los snackbars en la s clases ProductoScreen y pedidoScreen. 
+Se agregaron correctamente los tooltips y los snackbars en las clases ProductoScreen y pedidoScreen. 
 
 ### Punto 4 
 > Manual de usuario
