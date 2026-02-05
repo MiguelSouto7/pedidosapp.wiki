@@ -2,7 +2,7 @@
 ### Punto 1
 > Estructura y funcionalidad de la aplicación
 
-La aplicación presenta una estructura Flutter válida y funcional. El proyecto se organiza con las carpetas estándar (lib, android, ios, web), lo cual facilita la comprensión inicial. La aplicación del bar funciona y permite navegar entre pantallas, lo que demuestra que la base del ejercicio está correctamente implementada.
+La aplicación presenta una estructura Flutter válida y funcional. El proyecto se se ha creado con el mvvm. La aplicación del bar funciona y permite navegar entre pantallas, lo que demuestra que la base del ejercicio está correctamente implementada.
 
 ### Punto 2
 > Comentarios y documentación
